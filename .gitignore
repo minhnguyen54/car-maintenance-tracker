@@ -1,0 +1,59 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Django/local runtime files
+db.sqlite3
+*.sqlite3
+*.sqlite
+staticfiles/
+media/
+
+# Build and distribution output
+build/
+dist/
+*.egg-info/
+
+# Generated reports and chart exports
+exports/
+plots/*.png
+
+# Database dumps and local backups
+*.sql
+*.dump
+*.bak
+
+# Node/front-end dependencies if added later
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

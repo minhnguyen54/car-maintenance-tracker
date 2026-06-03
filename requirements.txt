@@ -1,0 +1,7 @@
+Django==5.2.3
+matplotlib
+openai
+pandas
+psycopg2-binary
+python-dotenv
+seaborn
